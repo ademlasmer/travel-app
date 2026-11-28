@@ -1,0 +1,127 @@
+.filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px 24px;
+  margin: 32px 0 28px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.filter-left {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
+/* Search */
+.search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #f4f7fa;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 0 14px;
+  height: 42px;
+  min-width: 260px;
+  transition: border-color 0.2s;
+}
+
+.search-wrap:focus-within {
+  border-color: #2b6cb0;
+}
+
+.search-ic { font-size: 0.9rem; opacity: 0.5; }
+
+.search-input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 0.9rem;
+  flex: 1;
+  font-family: inherit;
+  color: #1a1a2e;
+}
+
+.clear-btn {
+  background: none;
+  border: none;
+  font-size: 0.75rem;
+  color: #aaa;
+  cursor: pointer;
+  padding: 2px;
+  line-height: 1;
+}
+
+.clear-btn:hover { color: #555; }
+
+/* Rating filter */
+.rating-filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-label {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #666;
+  white-space: nowrap;
+}
+
+.rating-options {
+  display: flex;
+  gap: 6px;
+}
+
+.rating-btn {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1.5px solid #e2e8f0;
+  background: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #666;
+  cursor: pointer;
+  font-family: inherit;
+  transition: all 0.2s;
+}
+
+.rating-btn:hover {
+  border-color: #2b6cb0;
+  color: #2b6cb0;
+}
+
+.rating-btn.active {
+  background: #2b6cb0;
+  border-color: #2b6cb0;
+  color: #fff;
+}
+
+/* Add button */
+.btn-add {
+  background: linear-gradient(135deg, #2b6cb0 0%, #1a4f8a 100%);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  padding: 11px 22px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  white-space: nowrap;
+  transition: transform 0.15s, box-shadow 0.15s;
+  box-shadow: 0 4px 14px rgba(43, 108, 176, 0.35);
+}
+
+.btn-add:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(43, 108, 176, 0.45);
+}

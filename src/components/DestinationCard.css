@@ -1,0 +1,154 @@
+.dest-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dest-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.13);
+}
+
+/* Image */
+.card-img-wrap {
+  position: relative;
+  height: 200px;
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.badge-popular {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(255,255,255,0.92);
+  color: #333;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  backdrop-filter: blur(4px);
+}
+
+.badge-rating {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  backdrop-filter: blur(4px);
+}
+
+/* Body */
+.card-body {
+  padding: 18px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 6px;
+}
+
+.card-location {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #2b6cb0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.card-desc {
+  font-size: 0.82rem;
+  color: #777;
+  line-height: 1.55;
+  flex: 1;
+  margin: 0;
+}
+
+/* Stars */
+.card-stars {
+  margin: 2px 0;
+}
+
+/* Footer */
+.card-footer {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 4px;
+  padding-top: 10px;
+  border-top: 1px solid #f0f4f8;
+}
+
+.card-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.meta-duration {
+  font-size: 0.78rem;
+  color: #888;
+  font-weight: 500;
+}
+
+.card-price-block {
+  text-align: right;
+}
+
+.price-from {
+  display: block;
+  font-size: 0.68rem;
+  color: #aaa;
+  font-weight: 500;
+}
+
+.price-value {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #2b6cb0;
+  letter-spacing: -0.02em;
+}
+
+/* Explore btn */
+.btn-explore {
+  margin-top: 14px;
+  width: 100%;
+  background: #f0f7ff;
+  border: 1.5px solid #bee3f8;
+  color: #2b6cb0;
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.btn-explore:hover {
+  background: #2b6cb0;
+  color: #fff;
+  border-color: #2b6cb0;
+  transform: translateY(-1px);
+}

@@ -1,0 +1,105 @@
+.add-modal .modal-content {
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.18);
+  overflow: hidden;
+}
+
+.modal-header-custom {
+  background: linear-gradient(135deg, #2b6cb0 0%, #1a4f8a 100%);
+  border-bottom: none;
+  padding: 20px 24px;
+}
+
+.modal-header-custom .btn-close {
+  filter: invert(1);
+  opacity: 0.8;
+}
+
+.modal-title-custom {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.02em;
+}
+
+.modal-body-custom {
+  padding: 28px 28px 20px;
+  background: #fff;
+}
+
+.form-label-custom {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #444;
+  margin-bottom: 6px;
+  display: block;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.input-custom {
+  border-radius: 10px !important;
+  border: 1.5px solid #e2e8f0 !important;
+  font-family: inherit !important;
+  font-size: 0.9rem !important;
+  color: #1a1a2e !important;
+  padding: 10px 14px !important;
+  transition: border-color 0.2s !important;
+}
+
+.input-custom:focus {
+  border-color: #2b6cb0 !important;
+  box-shadow: 0 0 0 3px rgba(43,108,176,0.12) !important;
+}
+
+/* Stars */
+.stars-wrap {
+  display: flex;
+  align-items: center;
+}
+
+.rating-error {
+  color: #e53e3e;
+  font-size: 0.8rem;
+  margin-top: 4px;
+}
+
+/* Modal actions */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px solid #f0f4f8;
+  margin-top: 4px;
+}
+
+.btn-cancel {
+  border-radius: 10px !important;
+  border-color: #e2e8f0 !important;
+  color: #666 !important;
+  font-weight: 600 !important;
+  font-family: inherit !important;
+  padding: 10px 20px !important;
+}
+
+.btn-cancel:hover {
+  background: #f4f7fa !important;
+}
+
+.btn-submit {
+  background: linear-gradient(135deg, #2b6cb0 0%, #1a4f8a 100%) !important;
+  border: none !important;
+  border-radius: 10px !important;
+  font-weight: 700 !important;
+  font-family: inherit !important;
+  padding: 10px 24px !important;
+  box-shadow: 0 4px 14px rgba(43,108,176,0.35) !important;
+  transition: transform 0.15s, box-shadow 0.15s !important;
+}
+
+.btn-submit:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 6px 20px rgba(43,108,176,0.45) !important;
+}
